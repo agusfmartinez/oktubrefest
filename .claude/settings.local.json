@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la \"C:\\\\Users\\\\HP\\\\Documents\\\\Agus\\\\Unahur\\\\Obj2\\\\practicaParcial1_recetas\")",
+      "Read(//c/Users/HP/Documents/Agus/Unahur/Obj2/practicaParcial1_recetas/**)",
+      "mcp__plugin_context-mode_context-mode__ctx_batch_execute"
+    ]
+  }
+}
